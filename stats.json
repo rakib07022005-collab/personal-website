@@ -14,8 +14,8 @@
     },
     {
       "value": 11295,
-      "prefix": "",
-      "suffix": "SAR",
+      "prefix": "$",
+      "suffix": "+",
       "label": "Total revenue"
     },
     {
