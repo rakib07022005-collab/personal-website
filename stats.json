@@ -1,1 +1,28 @@
-{"stats":[{"value":1,"suffix":"+","label":"Year of experience"},{"value":1,"label":"Client served"},{"value":2665,"prefix":"$","label":"Total revenue"},{"value":1,"label":"Country worked in"}]}
+{
+  "stats": [
+    {
+      "value": 1,
+      "prefix": "",
+      "suffix": "+",
+      "label": "Year of experience"
+    },
+    {
+      "value": 2,
+      "prefix": "",
+      "suffix": "",
+      "label": "Client served"
+    },
+    {
+      "value": 11295,
+      "prefix": "SR",
+      "suffix": "",
+      "label": "Total revenue"
+    },
+    {
+      "value": 1,
+      "prefix": "",
+      "suffix": "",
+      "label": "Country worked in"
+    }
+  ]
+}
